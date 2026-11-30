@@ -1,5 +1,5 @@
 ---
-name: unforgetter-memory
+name: memory
 description: Save and recall project memory with the connected Unforgetter MCP tools. Use when the user states a decision, rule, requirement, preference or correction (even while asking for something else, and without a "save this" request), and before work that needs earlier project context, decisions or sources. Skip self-contained tasks that need no project context.
 ---
 

@@ -4,7 +4,7 @@ Unforgetter gives your AI assistant access to your saved project memory: current
 
 ## What this plugin contains
 
-- One skill (`unforgetter-memory`): written guidance that tells the assistant when to load project context, how to show sources, and when to save a decision, rule, preference or correction that you stated.
+- One skill (`memory`): written guidance that tells the assistant when to load project context, how to show sources, and when to save a decision, rule, preference or correction that you stated.
 - `mcp.json`: one remote MCP server, `unforgetter`, at https://app.unforgetter.com/mcp. You sign in with OAuth in your browser; the file holds no tokens, keys or headers.
 - An icon, plus the manifests `.cursor-plugin/plugin.json` (Grok Bot and Cursor), `.claude-plugin/plugin.json` (Claude) and `.antigravity-plugin/plugin.json` (Google Antigravity).
 - `mcp_config.json` and `rules/AGENTS.md`: used by Antigravity. The MCP server URL is the same; Antigravity signs in with OAuth. The rule is a short reminder to load project context and to save what you state in the same turn.

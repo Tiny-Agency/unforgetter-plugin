@@ -6,7 +6,7 @@ Unforgetter gives your AI assistant access to your saved project memory: current
 
 - `plugin.json`: the plugin manifest.
 - `mcp_config.json`: one remote MCP server, `unforgetter`, at https://app.unforgetter.com/mcp. You sign in with OAuth in your browser; the file holds no tokens, keys or headers.
-- One skill (`skills/unforgetter-memory`): written guidance that tells the assistant when to load project context, how to show sources, and when to save a decision, rule, preference or correction that you stated.
+- One skill (`skills/memory`): written guidance that tells the assistant when to load project context, how to show sources, and when to save a decision, rule, preference or correction that you stated.
 - One always-on rule (`rules/AGENTS.md`): a short reminder to load project context before project work and to save what you state in the same turn.
 - An icon.
 
